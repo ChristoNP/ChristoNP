@@ -6,7 +6,6 @@ const christ0 = {
     "HRIS web app (attendance) — Vue + Express + PostgreSQL",
     "Admin dashboard — Hono + HTMX + PostgreSQL",
   ],
-  shipped:    "Budget control app — Next.js + PostgreSQL (in production)",
   stack:      ["Vue", "Next.js", "Express", "Hono", "HTMX", "PostgreSQL"],
   alsoInto:   "bass 🎸",
 };
