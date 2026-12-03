@@ -42,56 +42,10 @@ const christ0 = {
 
 </div>
 
-## GitHub Stats
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChristoNP&theme=radical&hide_border=true&background=0D1117&ring=F97316&fire=FF6B6B&currStreakLabel=F97316)](https://git.io/streak-stats)
-
-</div>
-
-## Featured Projects
-<div align="center">
-    <table>
-    <tr>
-        <td align="center" width="200">
-            🎸<br>
-            <strong>pickMe</strong><br>
-            Interactive web app to learn & master fingerstyle guitar<br>
-            <em>Tech: <img src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></em><br>
-            <a href="https://github.com/pickMe-Project/pickMe">View Project →</a>
-        </td>
-        <td align="center" width="200">
-            🤖<br>
-            <strong>hype-bot</strong><br>
-            A hype bot built with TypeScript<br>
-            <em>Tech: <img src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></em><br>
-            <a href="https://github.com/ChristoNP/hype-bot">View Project →</a>
-        </td>
-    </tr>
-    <tr>
-        <td align="center" width="200">
-            🛒<br>
-            <strong>Cartify</strong><br>
-            Shopping cart application<br>
-            <em>Tech: <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="Javascript"></em><br>
-            <a href="https://github.com/ChristoNP/Cartify">View Project →</a>
-        </td>
-        <td align="center" width="200">
-            📱<br>
-            <strong>Mobile-App</strong><br>
-            Mobile application project<br>
-            <em>Tech: <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="Javascript"></em><br>
-            <a href="https://github.com/ChristoNP/Mobile-App">View Project →</a>
-        </td>
-    </tr>
-    </table>
-</div>
-
 ## Currently
 
-- 🏗️ Building HRIS tools for STI
-- 📦 Already shipped a budget control app in production
+- 🏗️ Building for STI
+- 📦 Already shipped various app in production
 - 🎸 Playing bass when the compiler's thinking
 
 ## Connect With Me
